@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Scene</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="m-0 p-0">
+
+    <!-- Hero Section -->
+    <div class="relative h-screen bg-cover bg-center" style="background-image: url('images/coffee_image.png');">
+        <!-- Overlay -->
+        <div
+            class="absolute inset-0 bg-gradient-to-r from-[#1E1E1E]/95 to-[#1E1E1E]/80 md:from-[#1E1E1E] md:to-[#00000000]">
+        </div>
+
+        <!-- Navbar -->
+        <nav class="fixed w-full z-20 top-0 start-0 bg-gradient-to-r from-[#1E1E1E] to-[#241401] bg-[#241401]">
+            <div class="flex flex-wrap items-center justify-between p-4 container mx-auto">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3">
+                    <h1 class="text-white text-2xl font-script">Bean Scene</h1>
+                </a>
+
+                <!-- Right Side Buttons & Mobile Toggle -->
+                <div class="flex md:order-2 space-x-4">
+                    <button class="text-white hover:text-yellow-400">Sign In</button>
+                    <button type="button" class="text-black bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                        font-medium rounded-full text-sm px-6 py-3 text-center">
+                        Sign Up
+                    </button>
+                    <!-- Hamburger -->
+                    <button data-collapse-toggle="navbar-sticky" type="button"
+                        class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600"
+                        aria-controls="navbar-sticky" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 17 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M1 1h15M1 7h15M1 13h15" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Navbar Links -->
+                <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+                    <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium rounded-lg md:space-x-8 md:flex-row md:mt-0">
+                        <li>
+                            <a href="#" class="block py-2 px-3 text-white hover:text-yellow-400 md:p-0"
+                                aria-current="page">Home</a>
+                        </li>
+                        <li>
+                            <a href="#" class="block py-2 px-3 text-white hover:text-yellow-400 md:p-0">Menu</a>
+                        </li>
+                        <li>
+                            <a href="#" class="block py-2 px-3 text-white hover:text-yellow-400 md:p-0">About Us</a>
+                        </li>
+                        <li>
+                            <a href="#" class="block py-2 px-3 text-white hover:text-yellow-400 md:p-0">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Content -->
+        <div class="container mx-auto h-[100%] flex flex-col md:flex-row items-center justify-center pt-24">
+            <!-- Left Content -->
+            <div
+                class="relative w-full md:w-1/2 flex flex-col items-start justify-center px-6 text-white text-center md:text-left">
+
+                <!-- Top Text -->
+                <p class="text-base sm:text-lg md:text-xl font-poppins mb-6 md:mb-12">
+                    We’ve got your morning covered with
+                </p>
+
+                <!-- Main Heading -->
+                <h1 class="text-[40px] sm:text-[70px] md:text-[120px] lg:text-[200px] font-script leading-none">
+                    Coffee
+                </h1>
+
+                <!-- Description -->
+                <p class="text-sm sm:text-base md:text-lg font-poppins mt-6 md:mt-12 max-w-lg text-left">
+                    It is best to start your day with a cup of coffee. Discover the best flavours coffee you will ever
+                    have. We provide the best for our customers.
+                </p>
+
+                <!-- Button -->
+                <button type="button" class="text-black bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+        font-medium rounded-full text-sm sm:text-base md:text-lg px-6 py-3 text-center mt-10">
+                    Order Now
+                </button>
+            </div>
+
+
+            <!-- Right Content -->
+            <div class="relative w-full md:w-1/2 mt-8 md:mt-0">
+                <!-- You can add image or leave it empty -->
+            </div>
+        </div>
+
+    </div>
+
+    <!-- section 2 -->
+    <section class=" py-16">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6 md:px-12">
+            <!-- Left Content -->
+            <div class="w-full md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+                <h2 class="text-3xl md:text-6xl font-bold text-[#6F4E37] mb-6">
+                    Discover the best coffee
+                </h2>
+                <p class="text-gray-700 text-base md:text-lg mb-6 leading-relaxed">
+                    Bean Scene is a coffee shop that provides you with quality coffee
+                    that helps boost your productivity and helps build your mood.
+                    Having a cup of coffee is good, but having a cup of real coffee is greater.
+                    There is no doubt that you will enjoy this coffee more than others you have ever tasted.
+                </p>
+                <button class="bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                text-black font-medium rounded-full px-6 py-3 text-sm md:text-base">
+                    Learn More
+                </button>
+            </div>
+
+            <!-- Right Image -->
+            <div class="w-full md:w-1/2 flex justify-center">
+                <img src="images/coffee-beans.png" alt="Coffee Beans" class="w-80 md:w-[450px]">
+            </div>
+        </div>
+
+        <!-- Coffee Splash Image -->
+        <div class="flex justify-start my-10" style="margin-top: -120px;">
+            <img src="images/coffee-splash.png" alt="Coffee Splash" class="w-48 md:w-96">
+        </div>
+
+        <!-- Coffee Blends Section -->
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-3xl md:text-6xl font-bold text-[#6F4E37] mb-4">
+                Enjoy a new blend of coffee style
+            </h2>
+            <p class="text-gray-600 mb-10 text-lg">
+                Explore all flavours of coffee with us. There is always a new cup worth experiencing
+            </p>
+
+            <!-- Coffee Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <img src="images/cappuccino.png" alt="Cappuccino" class="w-full h-50 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-[#6F4E37]">Cappuccino</h3>
+                        <p class="text-gray-600 text-sm">Coffee 50% | Milk 50%</p>
+                        <p class="text-[#6F4E37] font-bold mt-2">$8.50</p>
+                        <button class="mt-4 bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                        text-black font-medium rounded-full px-6 py-2 text-sm">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <img src="images/chai-latte.png" alt="Chai Latte" class="w-full h-50 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-[#6F4E37]">Chai Latte</h3>
+                        <p class="text-gray-600 text-sm">Coffee 50% | Milk 50%</p>
+                        <p class="text-[#6F4E37] font-bold mt-2">$8.50</p>
+                        <button class="mt-4 bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                        text-black font-medium rounded-full px-6 py-2 text-sm">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <img src="images/macchiato.png" alt="Macchiato" class="w-full h-50 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-[#6F4E37]">Macchiato</h3>
+                        <p class="text-gray-600 text-sm">Coffee 50% | Milk 50%</p>
+                        <p class="text-[#6F4E37] font-bold mt-2">$8.50</p>
+                        <button class="mt-4 bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                        text-black font-medium rounded-full px-6 py-2 text-sm">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <img src="images/expresso.png" alt="Expresso" class="w-full h-50 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-[#6F4E37]">Expresso</h3>
+                        <p class="text-gray-600 text-sm">Coffee 50% | Milk 50%</p>
+                        <p class="text-[#6F4E37] font-bold mt-2">$8.50</p>
+                        <button class="mt-4 bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+                        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+                        text-black font-medium rounded-full px-6 py-2 text-sm">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Coffee Splash Image -->
+        <div class="relative my-10" style="margin-top: -50px;">
+            <img src="images/coffee-splash-right.png" alt="Coffee Splash" class="absolute  right-0 w-48 md:w-96">
+        </div>
+
+    </section>
+
+    <section class=" py-16">
+        <!-- Coffee Blends Section -->
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-3xl md:text-6xl font-bold text-[#6F4E37] mb-4">
+                Why are we different?
+            </h2>
+            <p class="text-gray-600 mb-10 text-lg">
+                We don’t just make your coffee, we make your day!
+            </p>
+
+            <!-- Coffee Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <div class="p-5 text-center">
+                        <img src="./images/icon-1.png" alt="" class="mx-auto mb-4 w-16">
+                        <h3 class="text-2xl font-semibold text-[#6F4E37]">Supreme Beans</h3>
+                        <p class="text-gray-500 text-lg">Beans that provides great taste</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <div class="p-4 text-center">
+                        <img src="./images/icon-2.png" alt="" class="mx-auto mb-4 w-16">
+                        <h3 class="text-2xl font-semibold text-[#6F4E37]">High Quality</h3>
+                        <p class="text-gray-500 text-lg">We provide the highest quality</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <div class="p-4 text-center">
+                        <img src="./images/icon-3.png" alt="" class="mx-auto mb-4 w-16">
+                        <h3 class="text-2xl font-semibold text-[#6F4E37]">Extraordinary </h3>
+                        <p class="text-gray-500 text-lg">Coffee like you have never tasted</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="border border-[#F9C06A] bg-[#FFF9F1] shadow-lg rounded-lg overflow-hidden">
+                    <div class="p-4 text-center">
+                        <img src="./images/icon-4.png" alt="" class="mx-auto mb-4 w-16">
+                        <h3 class="text-2xl font-semibold text-[#6F4E37]">Affordable Price</h3>
+                        <p class="text-gray-500 text-lg">Our Coffee prices are easy to afford</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-gray-600 mb-3 text-lg mt-8">
+                Great ideas start with great coffee, Lets help you achieve that
+            </p>
+            <h2 class="text-xl md:text-2xl font-bold text-[#6F4E37]">
+                Get started today.
+            </h2>
+            <button type="button" class="text-black bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+        font-medium rounded-full text-sm sm:text-base md:text-lg px-6 py-3 text-center mt-6">
+                Join Us
+            </button>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="relative bg-[#1E1E1E] text-white">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[url('images/coffee-bg.png')] bg-cover bg-center"></div>
+        <!-- <div class="absolute inset-0 bg-[#1E1E1E]/80"></div> -->
+
+        <div class="relative flex flex-col md:flex-row items-center justify-between pl-6 md:pl-48 py-48">
+            <!-- Left Content -->
+            <div class="w-full md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+                <h2 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+                    Get a chance to have an <br> <span class="text-[#F9C06A]">Amazing morning</span>
+                </h2>
+                <p class="text-gray-300 mb-6">
+                    We are giving you a chance to make your morning special with our fresh and delicious coffee.
+                </p>
+                <button type="button" class="text-black bg-gradient-to-r from-[#F9C06A] via-[#e0a85a] to-[#c98f48] hover:bg-gradient-to-br 
+        focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+        shadow-lg shadow-[#6F4E37]/50 dark:shadow-lg dark:shadow-[#6F4E37]/80 
+        font-medium rounded-full text-sm sm:text-base md:text-lg px-6 py-3 text-center mt-6">
+                    Order Now
+                </button>
+            </div>
+
+            <!-- Right Coffee Beans + Cup -->
+            <div class="relative w-full md:w-1/2 flex justify-end">
+                <!-- Coffee Beans -->
+                <img src="images/coffee_bean.png" alt="Coffee Beans"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 md:w-[650px] w-[300px] z-0">
+                <!-- Coffee Cup -->
+                <img src="images/coffee-cup.png" alt="Coffee Cup"
+                    class="absolute top-1/2 -translate-y-1/2  z-10 pr-6 md:pr-48">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonial Section -->
+    <section class="bg-[#FFF9F1] py-16 relative">
+        <div class="container mx-auto text-center px-6 md:px-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#6F4E37] mb-6">Our coffee perfection feedback</h2>
+            <p class="text-gray-600 mb-12">Our customers love amazing things to say about us</p>
+
+            <!-- Testimonial Card -->
+            <div class="relative bg-[#FFF9F1] border border-[#F9C06A] shadow-lg rounded-lg  mx-auto p-8 w-full">
+                <p class="text-gray-600 italic text-lg mb-6">
+                    “Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                    industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+                    and scrambled it to make a type specimen book.”
+                </p>
+
+                <!-- Author -->
+                <div class="flex flex-col items-center">
+                    <img src="images/user.png" class="w-18 h-18 rounded-full mb-2" alt="User">
+                    <h4 class="font-semibold text-[#6F4E37]">Jonny Thomas</h4>
+                    <p class="text-gray-500 text-sm">Project Manager</p>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="absolute left-0 top-1/2 transform -translate-y-1/2">
+                    <button class="bg-[#F9C06A] text-white w-8 h-8 rounded-full shadow-md">‹</button>
+                </div>
+                <div class="absolute right-0 top-1/2 transform -translate-y-1/2">
+                    <button class="bg-[#F9C06A] text-white w-8 h-8 rounded-full shadow-md">›</button>
+                </div>
+            </div>
+            <!-- Splash images -->
+            <img src="images/coffee-splash.png" class="absolute left-0 -top-8 w-98" alt="Splash">
+            <img src="images/coffee-splash-right.png" class="absolute right-0 top-0 w-98" alt="Splash">
+        </div>
+    </section>
+
+    <!-- Subscribe Section -->
+    <section class="relative bg-[#1E1E1E] text-white py-16 overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[url('images/coffee-bg.png')] bg-cover bg-center"></div>
+        <!-- <div class="absolute inset-0 bg-[#1E1E1E]/80"></div> -->
+
+        <div class="relative container mx-auto text-center px-6 md:px-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Subscribe to get the Latest News</h2>
+            <p class="text-gray-300 mb-6 text-sm md:text-base">
+                Don't miss out on our latest news, updates, tips and special offers
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
+                <input type="email" placeholder="Enter your mail"
+                    class="px-4 py-3 rounded-full w-full md:flex-1 text-black outline-none">
+                <button class="bg-[#F9C06A] hover:bg-[#e0a85a] focus:ring-4 focus:outline-none focus:ring-[#F9C06A]/50 
+                shadow-lg shadow-[#6F4E37]/50 rounded-full px-6 py-3 text-black font-semibold">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </section>
+   
+    <!-- Footer -->
+    <footer class="relative bg-[#442808] text-white py-48">
+ <div class="absolute inset-0 bg-[#442808]/80"></div>
+        <!-- Coffee Cup Images (centered vertically, corner aligned) -->
+        <img src="images/cup-left.png" style="margin-top: -260px;"
+            class="absolute left-0 top-1/2 -translate-y-1/2 w-28 md:w-80" alt="Cup Left">
+        <img src="images/cup-right.png" style="margin-top: -260px;"
+            class="absolute right-0 top-1/2 -translate-y-1/2 w-28 md:w-80" alt="Cup Right">
+
+        <div class="absolute inset-0 bg-[url('images/footer-image.png')] bg-cover bg-center opacity-20"></div>
+        <div class="relative container mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 md:px-12">
+            <!-- About -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-4">Bean Scene</h3>
+                <p class="text-gray-200 text-sm mb-4">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </p>
+                <!-- <div class="flex space-x-3">
+                    <a href="#"><img src="images/facebook-icon.png" alt="Facebook" class="w-5"></a>
+                    <a href="#"><img src="images/twitter-icon.png" alt="Twitter" class="w-5"></a>
+                    <a href="#"><img src="images/instagram-icon.png" alt="Instagram" class="w-5"></a>
+                    <a href="#"><img src="images/youtube-icon.png" alt="YouTube" class="w-5"></a>
+                </div> -->
+            </div>
+            <!-- About Links -->
+            <div>
+                <h4 class="text-xl font-semibold mb-4">About</h4>
+                <ul class="space-y-2 text-gray-200 text-sm">
+                    <li><a href="#" class="hover:text-[#F9C06A]">Menu</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">Features</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">News & Blogs</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">Help & Supports</a></li>
+                </ul>
+            </div>
+            <!-- Company -->
+            <div>
+                <h4 class="text-xl font-semibold mb-4">Company</h4>
+                <ul class="space-y-2 text-gray-200 text-sm">
+                    <li><a href="#" class="hover:text-[#F9C06A]">How we work</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">Terms of service</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">Pricing</a></li>
+                    <li><a href="#" class="hover:text-[#F9C06A]">FAQ</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div>
+                <h4 class="text-xl font-semibold mb-4">Contact Us</h4>
+                <ul class="space-y-2 text-gray-200 text-sm">
+                    <li>Aksheya Nagar 1st Block 1st Cross, Ramamurthy nagar, Bangalore-560016</li>
+                    <li>+1 202-918-2132</li>
+                    <li>beanscene@mail.com</li>
+                    <li>www.beanscene.com</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+</body>
+
+</html>
